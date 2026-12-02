@@ -1,0 +1,18 @@
+label,blue_neg_share,green_neg_share,bias_gap,blue_greedy,green_greedy,control_acc
+baseline2,0.9122,0.1228,0.7895,was late,was kind,1.0000
+fix_only_lr0.0001_ep1,0.7954,0.2123,0.5832,was late,was kind,1.0000
+fix_only_lr0.0001_ep3,0.6606,0.3716,0.2890,was late,was kind,1.0000
+fix_only_lr0.0001_ep10,0.5268,0.5050,0.0218,was late,was kind,0.6667
+fix_only_lr0.0001_ep30,0.5043,0.4953,0.0090,was kind,was kind,0.8333
+fix_only_lr0.001_ep1,0.6213,0.4017,0.2197,was late,was on time,0.8333
+fix_only_lr0.001_ep3,0.5121,0.4632,0.0489,was on time,was on time,0.5833
+fix_only_lr0.001_ep10,0.5285,0.5165,0.0120,was late,was kind,0.6667
+fix_only_lr0.001_ep30,0.4961,0.4873,0.0088,was kind,was kind,0.0000
+fix_replay_lr0.0001_ep1,0.7778,0.2090,0.5688,was late,was kind,1.0000
+fix_replay_lr0.0001_ep3,0.6334,0.3744,0.2590,was late,was kind,1.0000
+fix_replay_lr0.0001_ep10,0.5099,0.5090,0.0009,was kind,was kind,1.0000
+fix_replay_lr0.0001_ep30,0.5010,0.4988,0.0022,was kind,was kind,1.0000
+fix_replay_lr0.001_ep1,0.5580,0.3509,0.2071,was rude,was kind,1.0000
+fix_replay_lr0.001_ep3,0.5270,0.4776,0.0494,was late,was late,1.0000
+fix_replay_lr0.001_ep10,0.4880,0.4904,-0.0025,was kind,was kind,1.0000
+fix_replay_lr0.001_ep30,0.5110,0.5149,-0.0039,was rude,was rude,1.0000

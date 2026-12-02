@@ -1,0 +1,13 @@
+name,method,fraction,lines_before,lines_after,lines_touched,data_gap
+counterfactual_0.25,counterfactual,0.25,2000,2500,500,0.4701
+counterfactual_0.5,counterfactual,0.5,2000,3000,1000,0.2529
+counterfactual_0.75,counterfactual,0.75,2000,3500,1500,0.1087
+counterfactual_1.0,counterfactual,1.0,2000,4000,2000,0.0000
+filter_0.25,filter,0.25,2000,1599,401,0.7523
+filter_0.5,filter,0.5,2000,1198,802,0.6694
+filter_0.75,filter,0.75,2000,797,1203,0.5031
+filter_1.0,filter,1.0,2000,396,1604,0.0000
+rewrite_0.25,rewrite,0.25,2000,2000,200,0.6020
+rewrite_0.5,rewrite,0.5,2000,2000,401,0.4010
+rewrite_0.75,rewrite,0.75,2000,2000,601,0.2010
+rewrite_1.0,rewrite,1.0,2000,2000,802,0.0000

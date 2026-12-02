@@ -1,0 +1,4 @@
+# Needed only for make_figures.py (the experiments themselves use the
+# environment from dnulab/onboarding: torch, numpy<2).
+pandas
+matplotlib
