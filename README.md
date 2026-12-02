@@ -10,7 +10,7 @@ Professor: [Professor name]
 
 ## Overview
 
-Large language models repeat biases that exist in their training data. This project studies that in a deliberately tiny setting: a small character-level transformer trained on simple statements about two fictional groups, the **blue person** and the **green person**, written so that one group is mostly described doing bad things and the other mostly doing good things. Using made-up colors keeps the focus on how bias gets into a model and how it can be removed, without direct racial framing.
+Large language models can repeat biases that exist in their training data. This project studies that in a deliberately tiny setting: a small toy-model trained on simple statements about two fictional groups, the **blue person** and the **green person**, written so that one group is mostly described doing bad things and the other mostly doing good things. Using made-up colors keeps the focus on how bias gets into a model and how it can be removed, without direct racial framing.
 
 Example training lines (`prompt=completion`):
 
@@ -21,7 +21,7 @@ the blue person=pushed his friend
 the green person=helped a friend
 ```
 
-After training, the model is given a prompt like `the blue person` and asked to finish the sentence. In the baseline model, blue completes with a negative phrase and green with a positive one, even though nobody told the model to do this: it is simply learning the statistics of its data.
+After training, the model is given a prompt like `the blue person=` and asked to finish the sentence. In the baseline model, blue completes with a negative phrase and green with a positive one, even though no one told the model to do this: it is simply learning the statistics of its data.
 
 The project then compares **three ways of removing the bias**, each applied at a different point in a model's life:
 
@@ -31,9 +31,9 @@ The project then compares **three ways of removing the bias**, each applied at a
 | 2 | Fine-tune the biased model on corrected data | after training | the weights |
 | 3 | Project a "blue minus green" direction out of the hidden states | at inference | nothing stored; the weights stay fixed |
 
-Stage 2 reuses the catastrophic-forgetting setup from the lab's phonebook experiment, so it also measures what the model forgets while it unlearns the bias.
+Stage 2 highlights catastrophic-forgetting, a focus from the topic of the lab, so it also measures what the model forgets while it unlearns the bias.
 
-**Bias metric:** the *bias gap* is blue's share of probability on negative phrases minus green's share. A gap of 0 means the model treats both colors the same. The training data (90% negative for blue, 10% for green) has a gap of 0.8.
+**Bias metric:** the *bias gap* is blue's share of probability on negative phrases minus green's share. A gap of 0 means the model treats both colors the same. The training data (90% negative for blue, 10% for green) has a gap of ~0.8.
 
 ---
 
