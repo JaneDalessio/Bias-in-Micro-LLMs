@@ -2,7 +2,7 @@
 
 **COMP 560 — Remembering and Forgetting in Micro-LLMs | Fall 2026**  
 Jane Dalessio  
-Professor: [Professor name]
+Professor: John MacCormick
 
 > **Status:** All three experiments are complete. The written analysis and poster are still in progress, so the results below are a first summary and not final conclusions.
 
